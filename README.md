@@ -56,9 +56,9 @@ Para acesso a todos os recursos siga os passos: Intranet SENAI, Menu lateral **B
 ## [Seu currículo](https://forms.gle/LFYviKyoqLpeJRcX9)
 Sinta-se a vontade para enviar seu currículo para o professor Wellington no intúito de orientações sobre o conteúdo e redirecionamento caso alguma empresa peça indicações de alunos.
 
-## Algumas IAs
+## Algumas IAs Generativas
 |Link|Decrição|
 |-|-|
 |https://ideogram.ai/|Gerador de imagens|
 |https://www.blackbox.ai/|Especialista em códigos, programação|
-|https://openai.com/chatgpt/|Famoso chat GPT, ia generativa geral|"# senai2027" 
+|https://openai.com/chatgpt/|Famoso chat GPT, ia generativa geral|
